@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0B0D,45:17171B,100:303039&height=190&section=header&text=YUVARAJ%20B%20TALAWAR&fontSize=38&fontColor=F5F5F7&fontAlignY=42&desc=SOFTWARE%20ENGINEER%20%E2%80%A2%20FULL-STACK%20DEVELOPER&descSize=13&descColor=A1A1AA&descAlignY=66&animation=fadeIn" alt="Yuvaraj B Talawar — Software Engineer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0B0D,45:17171B,100:303039&height=190&section=header&text=YUVARAJ%20B%20TALAWAR&fontSize=38&fontColor=F5F5F7&fontAlignY=42&desc=SOFTWARE%20ENGINEER%20%E2%80%A2%20FULL-STACK%20DEVELOPER&descSize=13&descColor=A1A1AA&descAlignY=66&animation=fadeIn" alt="Yuvraj B Talwar — Software Engineer" />
 
 <br/>
 
@@ -117,15 +117,21 @@ I'm a Computer Science Engineering student focused on building reliable, user-ce
 
 ## Contribution activity
 
-<div align="center">
 
-<img width="100%" src="https://raw.githubusercontent.com/yuvarajbtalawar99-creator/yuvarajbtalawar99-creator/output/github-contribution-grid-snake.svg" alt="Animated contribution graph snake"/>
+<h2 align="center">🚂 Contribution Journey</h2>
 
-</div>
+<p align="center">
+  <img
+    src="assets/contribution-train.gif"
+    width="100%"
+    alt="Animated contribution train"
+  />
+</p>
 
----
+<p align="center">
+  <i>Every commit moves the journey forward.</i>
+</p>
 
-<div align="center">
 
 ### Let's build something meaningful.
 
