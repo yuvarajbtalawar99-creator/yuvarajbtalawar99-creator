@@ -10,14 +10,12 @@
 
 <br/><br/>
 
-<a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-Connect-171717?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/yuvaraj-b-talawar-4280842b9"><img src="https://img.shields.io/badge/LinkedIn-Connect-171717?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 &nbsp;
 <a href="https://github.com/yuvarajbtalawar99-creator"><img src="https://img.shields.io/badge/GitHub-Follow-171717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
 &nbsp;
 <a href="mailto:yuvarajbtalawar99@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-171717?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
 &nbsp;
-<a href="YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-Explore-171717?style=flat-square&logo=safari&logoColor=white" alt="Portfolio"/></a>
-
 </div>
 
 ---
