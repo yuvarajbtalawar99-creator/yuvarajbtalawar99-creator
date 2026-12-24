@@ -2,7 +2,7 @@
 from PIL import Image
 
 # Load the 3x3 train storyboard
-image = Image.open("train-spritesheet.png").convert("RGB")
+image = Image.open("train-spritesheet.png.gif").convert("RGB")
 
 width, height = image.size
 cols, rows = 3, 3
