@@ -118,13 +118,14 @@ I'm a Computer Science Engineering student focused on building reliable, user-ce
 ## Contribution activity
 
 
+
 <h2 align="center">🚂 Contribution Journey</h2>
 
 <p align="center">
   <img
     src="assets/contribution-train.gif"
     width="100%"
-    alt="Animated contribution train"
+    alt="Animated train travelling across contribution activity"
   />
 </p>
 
