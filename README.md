@@ -115,25 +115,6 @@ I'm a Computer Science Engineering student focused on building reliable, user-ce
 
 ---
 
-## Contribution activity
-
-
-
-<h2 align="center">🚂 Contribution Journey</h2>
-
-<p align="center">
-  <img
-    src="assets/contribution-train.gif"
-    width="100%"
-    alt="Animated train travelling across contribution activity"
-  />
-</p>
-
-<p align="center">
-  <i>Every commit moves the journey forward.</i>
-</p>
-
-
 ### Let's build something meaningful.
 
 Open to thoughtful collaborations, challenging engineering problems, and opportunities to learn and contribute.
