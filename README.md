@@ -114,9 +114,9 @@ I'm a Computer Science Engineering student focused on building reliable, user-ce
 </div>
 
 ---
-
-### Let's build something meaningful.
 <div align="center">
+### Let's build something meaningful.
+
 Open to thoughtful collaborations, challenging engineering problems, and opportunities to learn and contribute.
 
 <a href="mailto:yuvarajbtalawar99@gmail.com">Get in touch ↗</a>
