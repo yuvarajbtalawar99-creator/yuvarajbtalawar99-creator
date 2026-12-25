@@ -116,7 +116,7 @@ I'm a Computer Science Engineering student focused on building reliable, user-ce
 ---
 
 ### Let's build something meaningful.
-
+<div align="center">
 Open to thoughtful collaborations, challenging engineering problems, and opportunities to learn and contribute.
 
 <a href="mailto:yuvarajbtalawar99@gmail.com">Get in touch ↗</a>
@@ -127,4 +127,5 @@ Open to thoughtful collaborations, challenging engineering problems, and opportu
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:303039,100:0B0B0D&height=75&section=footer" alt="Footer"/>
 
+</div>
 </div>
