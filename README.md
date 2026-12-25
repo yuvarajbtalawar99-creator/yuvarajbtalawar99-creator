@@ -115,7 +115,7 @@ I'm a Computer Science Engineering student focused on building reliable, user-ce
 
 ---
 <div align="center">
-### Let's build something meaningful.
+  Let's build something meaningful.
 
 Open to thoughtful collaborations, challenging engineering problems, and opportunities to learn and contribute.
 
