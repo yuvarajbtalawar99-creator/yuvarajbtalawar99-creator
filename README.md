@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0B0D,45:17171B,100:303039&height=190&section=header&text=YUVARAJ%20B%20TALAWAR&fontSize=38&fontColor=F5F5F7&fontAlignY=42&desc=SOFTWARE%20ENGINEER%20%E2%80%A2%20FULL-STACK%20DEVELOPER&descSize=13&descColor=A1A1AA&descAlignY=66&animation=fadeIn" alt="Yuvraj B Talwar — Software Engineer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0B0D,45:17171B,100:303039&height=190&section=header&text=YUVRAJ%20B%20TALWAR&fontSize=38&fontColor=F5F5F7&fontAlignY=42&desc=SOFTWARE%20ENGINEER%20%E2%80%A2%20FULL-STACK%20DEVELOPER&descSize=13&descColor=A1A1AA&descAlignY=66&animation=fadeIn" alt="Yuvraj B Talwar — Software Engineer" />
 
 <br/>
 
