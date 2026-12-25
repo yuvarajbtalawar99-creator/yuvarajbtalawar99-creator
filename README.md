@@ -101,7 +101,8 @@ I'm a Computer Science Engineering student focused on building reliable, user-ce
 <div align="center">
 
 <a href="https://github.com/yuvarajbtalawar99-creator">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=yuvarajbtalawar99-creator&show_icons=true&hide_title=true&hide_border=true&bg_color=00000000&title_color=18181B&text_color=52525B&icon_color=71717A&ring_color=71717A&include_all_commits=true" alt="GitHub statistics"/>
+ <img height="165" src="https://vercel.app" alt="GitHub statistics"/>
+
 </a>
 <a href="https://github.com/yuvarajbtalawar99-creator">
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yuvarajbtalawar99-creator&layout=compact&hide_border=true&bg_color=00000000&title_color=18181B&text_color=52525B&langs_count=6" alt="Most used languages"/>
